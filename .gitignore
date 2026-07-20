@@ -1,0 +1,6 @@
+.idea/
+__pycache__/
+*.pyc
+practice_tests.csv
+SATAnalyticsDashboard_version2_backup.py
+Version_1_Starter.py
