@@ -40,6 +40,24 @@ python main.py
 
 - This project was built as my first Python application to strengthen my programming fundamentals while creating a practical tool for tracking SAT practice performance.
 
+
+## Screenshots
+
+### Main Menu
+
+![Main Menu](screenshots/menu.png)
+
+### Statistics
+
+![Statistics](screenshots/statistics.png)
+
+
+
+### Practice Tests
+
+![Practice Tests](screenshots/practice-tests.png)
+
+
 ## Future Improvements
 
 - GUI version
